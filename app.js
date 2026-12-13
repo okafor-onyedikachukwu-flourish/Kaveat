@@ -1,4 +1,8 @@
+import { inject } from "@vercel/analytics";
 import { analyze, mask, SCAM_TYPES, RULES_ADVICE } from "/rules.js";
+
+// Initialize Vercel Web Analytics
+inject();
 
 const $ = (s) => document.querySelector(s);
 const msg = $("#msg");
