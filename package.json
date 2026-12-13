@@ -1,0 +1,6 @@
+{
+  "name": "kaveat",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.x" }
+}
